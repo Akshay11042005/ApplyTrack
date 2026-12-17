@@ -72,3 +72,18 @@ The following application workflows are included in the testing checklist:
 - Checking persistence after refreshing the page.
 
 Known limitations and test results will be documented after final testing.
+
+
+## Application Screenshots
+
+### 1. Dashboard
+![ApplyTrack Dashboard](dashboard.png)
+
+### 2. Applications List
+![Applications List](applications.png)
+
+### 3. Add Application
+![Add Application](add-application.png)
+
+### 4. Edit Application
+![Edit Application](edit-application.png)
