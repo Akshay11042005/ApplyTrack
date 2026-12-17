@@ -1,176 +1,74 @@
-# ApplyTrack – MERN Stack Job Application Tracker
+## Application Architecture
 
-ApplyTrack is a web-based job application tracking system built using the MERN stack. It helps users organize job applications, monitor application statuses, and manage their job search in one place.
-
-## Features
-
-- **Dashboard:** View total applications and status-wise statistics.
-- **Add Applications:** Save company name, job role, location, job type, application date, job link, and notes.
-- **View Applications:** Display saved applications in a structured table.
-- **Edit Applications:** Update previously saved application details.
-- **Delete Applications:** Remove applications that are no longer needed.
-- **Update Status:** Track applications as Applied, Interview, Selected, or Rejected.
-- **Search:** Find applications by company, role, or location.
-- **Filter:** Filter applications based on their current status.
-- **Database Persistence:** Store application records in MongoDB Atlas.
-
-## Technology Stack
-
-**Frontend**
-- React.js
-- Vite
-- JavaScript
-- Axios
-- CSS
-
-**Backend**
-- Node.js
-- Express.js
-- Mongoose
-
-**Database**
-- MongoDB Atlas
-
-**Development Tools**
-- Visual Studio Code
-- Git and GitHub
-- Code0 VS Code Extension
-
-## Project Structure
+ApplyTrack follows a client-server architecture using the MERN stack.
 
 ```text
-ApplyTrack/
-│
-├── client/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── api.js
-│   └── package.json
-│
-├── server/
-│   ├── config/
-│   │   └── db.js
-│   ├── controllers/
-│   │   └── applicationController.js
-│   ├── middleware/
-│   │   └── errorMiddleware.js
-│   ├── models/
-│   │   └── Application.js
-│   ├── routes/
-│   │   └── applicationRoutes.js
-│   ├── .env
-│   ├── server.js
-│   └── package.json
-│
-└── README.md
+React Frontend
+      |
+      | Axios HTTP Requests
+      |
+Express.js REST API
+      |
+      | Mongoose
+      |
+MongoDB Atlas
 ```
 
-## Installation and Setup
+### Main Backend Components
 
-### 1. Clone the Repository
+- **Routes:** Define application API endpoints.
+- **Controllers:** Handle application-related operations.
+- **Models:** Define the MongoDB application schema.
+- **Middleware:** Handle errors and API responses.
+- **Database Configuration:** Establish the MongoDB Atlas connection.
 
-```bash
-git clone https://github.com/Akshay11042005/ApplyTrack.git
-cd ApplyTrack
-```
+### Frontend Components
 
-### 2. Install Backend Dependencies
+- Dashboard statistics
+- Application management form
+- Applications table
+- Search and status filters
+- Edit and delete functionality
 
-```bash
-cd server
-npm install
-```
+## Screenshots and Demonstration
 
-### 3. Configure Environment Variables
+Screenshots of the application are available in the `screenshots/` directory.
 
-Create a `.env` file inside the `server` folder.
+| Screenshot | Description |
+|---|---|
+| `dashboard.png` | Main dashboard and statistics |
+| `applications.png` | Job applications table |
+| `add-application.png` | Add application form |
+| `edit-application.png` | Edit application form |
 
-Add the following configuration:
+## AI Development Experience – Code0
 
-```env
-PORT=5000
-MONGO_URI=your_mongodb_atlas_connection_string
-CLIENT_URL=http://localhost:5173
-```
+Code0 VS Code Extension was used as an AI-assisted development tool during the ApplyTrack project.
 
-Replace the MongoDB placeholder with your own MongoDB Atlas connection string. Never publish database credentials.
+The following activities document the actual Code0 assistance, independent verification, and outcomes.
 
-### 4. Start the Backend
+### Code0 Development Activities
 
-From the `server` folder, run:
+| No. | Development task | Code0 contribution | Independent verification |
+|---|---|---|---|
+| 1 | Express.js API review | To be documented from actual Code0 usage | Compare routes with controller functions |
+| 2 | React component review | To be documented from actual Code0 usage | Test dashboard and frontend workflows |
+| 3 | MongoDB integration review | To be documented from actual Code0 usage | Verify database connection and persistence |
+| 4 | API error handling review | To be documented from actual Code0 usage | Test validation and error responses |
+| 5 | Code quality and testing review | To be documented from actual Code0 usage | Run the application and test its features |
 
-```bash
-npm run dev
-```
+**Note:** The Code0 contributions, prompts, results, and verification evidence will be updated after completing each activity. Only activities actually performed using Code0 will be included in the final submission.
 
-The backend API runs at:
+## Testing
 
-`http://localhost:5000`
+The following application workflows are included in the testing checklist:
 
-### 5. Install Frontend Dependencies
+- Creating job applications.
+- Viewing saved applications.
+- Editing application information.
+- Updating application statuses.
+- Searching and filtering applications.
+- Deleting applications.
+- Checking persistence after refreshing the page.
 
-Open a second terminal:
-
-```bash
-cd client
-npm install
-```
-
-### 6. Start the Frontend
-
-```bash
-npm run dev
-```
-
-Open the local URL shown by Vite, usually:
-
-`http://localhost:5173`
-
-## API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/applications` | Retrieve all applications |
-| GET | `/api/applications/stats` | Retrieve dashboard statistics |
-| GET | `/api/applications/:id` | Retrieve an application |
-| POST | `/api/applications` | Create an application |
-| PUT | `/api/applications/:id` | Update an application |
-| DELETE | `/api/applications/:id` | Delete an application |
-
-## Application Statuses
-
-- Applied
-- Interview
-- Selected
-- Rejected
-
-## Code0 Extension Activities
-
-This project was developed with assistance from the Code0 VS Code extension.
-
-Document the actual Code0 activities performed during development below. Include screenshots or other evidence and independent verification for each activity as required by the assessment.
-
-1. **Activity 1:** [Describe the actual task and result]
-2. **Activity 2:** [Describe the actual task and result]
-3. **Activity 3:** [Describe the actual task and result]
-
-Add further activities only when supported by actual usage and evidence.
-
-## Future Improvements
-
-- User authentication and individual accounts.
-- Application reminders and notifications.
-- Resume management.
-- Data visualization and analytics.
-- Deployment for public access.
-
-## Author
-
-**Akshay Dumpala**
-
-GitHub: https://github.com/Akshay11042005
-
----
-
-This project was developed as part of a Software Developer Intern technical assessment.
+Known limitations and test results will be documented after final testing.
